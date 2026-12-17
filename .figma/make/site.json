@@ -1,0 +1,10 @@
+{
+  "description": "A responsive web application that adapts its layout to screens of all sizes, making content easy to access on desktop, tablet, and mobile.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
