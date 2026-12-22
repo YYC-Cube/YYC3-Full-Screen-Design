@@ -20,6 +20,7 @@
 [![Contributing](https://img.shields.io/badge/contributions-welcome-orange)](CONTRIBUTING.md)
 [![Code of Conduct](https://img.shields.io/badge/code_of_conduct-required-red)](CODE_OF_CONDUCT.md)
 [![Security Policy](https://img.shields.io/badge/security-policy-blueviolet)](SECURITY.md)
+[![Coverage](https://img.shields.io/badge/coverage-74%25-green)](./vitest.config.ts) <!-- yyc3:coverage-badge -->
 
 Dailytrack 学生学习任务追踪应用全屏高保真原型：从 splash / 登录注册到任务首页、添加任务、任务详情与个人主页的完整移动端旅程。Developed by **YYC³ Team** · YYC³ (YanYuCloudCube™).
 
