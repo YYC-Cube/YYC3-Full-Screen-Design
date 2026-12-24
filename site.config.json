@@ -1,10 +1,15 @@
 {
-  "description": "A responsive web application that adapts its layout to screens of all sizes, making content easy to access on desktop, tablet, and mobile.",
+  "description": "自适应各类屏幕尺寸的响应式网页应用，让内容在任意设备上清晰呈现。",
   "robots": {
     "index": false
   },
   "accessibility": {
     "addBypassLinks": false,
     "ignoreReducedMotion": false
+  },
+  "title": "YYC³ 全屏响应式设计",
+  "language": "zh-CN",
+  "icons": {
+    "icon": "/yyc3-icons/favicon/favicon.ico"
   }
 }
